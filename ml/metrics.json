@@ -1,0 +1,492 @@
+{
+  "sumber_data": "dataset/dataset_ml.csv",
+  "target": "target_return_depan",
+  "fitur_numerik": [
+    "return_1m",
+    "return_3m",
+    "return_12m",
+    "rasio_ma3",
+    "rasio_ma12",
+    "volatilitas_6m",
+    "rsi_14",
+    "dividen_12m",
+    "dividend_yield_12m",
+    "kurs_usdidr",
+    "kurs_return_1m",
+    "yield_obligasi_as_10th"
+  ],
+  "fitur_kategorikal": [
+    "kode",
+    "kategori"
+  ],
+  "pembagian_waktu": {
+    "metode": "Kronologis tanpa acak (80% tanggal terlama untuk latih, 20% tanggal terbaru untuk uji)",
+    "total_tanggal_unik_berlabel": 188,
+    "jumlah_bulan_latih": 150,
+    "jumlah_bulan_uji": 38,
+    "jumlah_baris_latih": 2494,
+    "jumlah_baris_uji": 646,
+    "latih_mulai": "2011-03-31",
+    "latih_akhir": "2023-08-31",
+    "uji_mulai": "2023-09-30",
+    "uji_akhir": "2026-10-31",
+    "bukti_tanpa_kebocoran_waktu": true
+  },
+  "evaluasi_uji": {
+    "linear_regression": {
+      "mae": 0.066165,
+      "rmse": 0.091802,
+      "akurasi_arah": 0.563467,
+      "akurasi_arah_persen": 56.35,
+      "r2": -0.127458
+    },
+    "random_forest": {
+      "mae": 0.06355,
+      "rmse": 0.086563,
+      "akurasi_arah": 0.529412,
+      "akurasi_arah_persen": 52.94,
+      "r2": -0.00245
+    }
+  },
+  "evaluasi_latih": {
+    "linear_regression": {
+      "mae": 0.055254,
+      "rmse": 0.081324,
+      "akurasi_arah": 0.55012,
+      "akurasi_arah_persen": 55.01,
+      "r2": 0.0413
+    },
+    "random_forest": {
+      "mae": 0.051165,
+      "rmse": 0.074311,
+      "akurasi_arah": 0.603849,
+      "akurasi_arah_persen": 60.38,
+      "r2": 0.199528
+    }
+  },
+  "model_terbaik": {
+    "nama": "random_forest",
+    "kriteria_pemilihan": "RMSE terkecil pada data uji kronologis",
+    "file_model": "ml/model_terbaik.joblib"
+  },
+  "top_10_fitur_random_forest": [
+    {
+      "fitur": "rasio_ma12",
+      "pengaruh": 0.151942
+    },
+    {
+      "fitur": "return_3m",
+      "pengaruh": 0.129341
+    },
+    {
+      "fitur": "return_12m",
+      "pengaruh": 0.107192
+    },
+    {
+      "fitur": "volatilitas_6m",
+      "pengaruh": 0.097311
+    },
+    {
+      "fitur": "yield_obligasi_as_10th",
+      "pengaruh": 0.093797
+    },
+    {
+      "fitur": "kurs_return_1m",
+      "pengaruh": 0.081856
+    },
+    {
+      "fitur": "kurs_usdidr",
+      "pengaruh": 0.079642
+    },
+    {
+      "fitur": "rasio_ma3",
+      "pengaruh": 0.073261
+    },
+    {
+      "fitur": "return_1m",
+      "pengaruh": 0.052781
+    },
+    {
+      "fitur": "rsi_14",
+      "pengaruh": 0.037356
+    }
+  ],
+  "evaluasi_per_aset_uji": [
+    {
+      "kode": "ADRO.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.116731,
+        "rmse": 0.152931,
+        "akurasi_arah_persen": 63.16
+      },
+      "random_forest": {
+        "mae": 0.076098,
+        "rmse": 0.096433,
+        "akurasi_arah_persen": 57.89
+      }
+    },
+    {
+      "kode": "ASII.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.058979,
+        "rmse": 0.070315,
+        "akurasi_arah_persen": 68.42
+      },
+      "random_forest": {
+        "mae": 0.060886,
+        "rmse": 0.0721,
+        "akurasi_arah_persen": 60.53
+      }
+    },
+    {
+      "kode": "BBCA.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.049868,
+        "rmse": 0.069301,
+        "akurasi_arah_persen": 60.53
+      },
+      "random_forest": {
+        "mae": 0.052595,
+        "rmse": 0.066695,
+        "akurasi_arah_persen": 42.11
+      }
+    },
+    {
+      "kode": "BBNI.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.065795,
+        "rmse": 0.07749,
+        "akurasi_arah_persen": 57.89
+      },
+      "random_forest": {
+        "mae": 0.065634,
+        "rmse": 0.078441,
+        "akurasi_arah_persen": 57.89
+      }
+    },
+    {
+      "kode": "BBRI.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.073673,
+        "rmse": 0.091322,
+        "akurasi_arah_persen": 50.0
+      },
+      "random_forest": {
+        "mae": 0.073717,
+        "rmse": 0.091864,
+        "akurasi_arah_persen": 42.11
+      }
+    },
+    {
+      "kode": "BMRI.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.067317,
+        "rmse": 0.081157,
+        "akurasi_arah_persen": 50.0
+      },
+      "random_forest": {
+        "mae": 0.066844,
+        "rmse": 0.079487,
+        "akurasi_arah_persen": 47.37
+      }
+    },
+    {
+      "kode": "BTC-USD",
+      "kategori": "Kripto",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.118142,
+        "rmse": 0.15323,
+        "akurasi_arah_persen": 57.89
+      },
+      "random_forest": {
+        "mae": 0.120179,
+        "rmse": 0.151812,
+        "akurasi_arah_persen": 47.37
+      }
+    },
+    {
+      "kode": "EMAS_IDR",
+      "kategori": "Emas",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.04452,
+        "rmse": 0.057786,
+        "akurasi_arah_persen": 73.68
+      },
+      "random_forest": {
+        "mae": 0.04733,
+        "rmse": 0.060816,
+        "akurasi_arah_persen": 71.05
+      }
+    },
+    {
+      "kode": "GC=F",
+      "kategori": "Emas",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.04435,
+        "rmse": 0.056648,
+        "akurasi_arah_persen": 65.79
+      },
+      "random_forest": {
+        "mae": 0.044924,
+        "rmse": 0.058374,
+        "akurasi_arah_persen": 63.16
+      }
+    },
+    {
+      "kode": "GLD",
+      "kategori": "Emas",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.045491,
+        "rmse": 0.058009,
+        "akurasi_arah_persen": 63.16
+      },
+      "random_forest": {
+        "mae": 0.046613,
+        "rmse": 0.059956,
+        "akurasi_arah_persen": 60.53
+      }
+    },
+    {
+      "kode": "ICBP.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.068515,
+        "rmse": 0.086115,
+        "akurasi_arah_persen": 42.11
+      },
+      "random_forest": {
+        "mae": 0.069187,
+        "rmse": 0.084602,
+        "akurasi_arah_persen": 36.84
+      }
+    },
+    {
+      "kode": "PTBA.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.067751,
+        "rmse": 0.084776,
+        "akurasi_arah_persen": 47.37
+      },
+      "random_forest": {
+        "mae": 0.060012,
+        "rmse": 0.08085,
+        "akurasi_arah_persen": 55.26
+      }
+    },
+    {
+      "kode": "TLKM.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.06333,
+        "rmse": 0.078229,
+        "akurasi_arah_persen": 47.37
+      },
+      "random_forest": {
+        "mae": 0.064883,
+        "rmse": 0.078775,
+        "akurasi_arah_persen": 50.0
+      }
+    },
+    {
+      "kode": "TLT",
+      "kategori": "Obligasi",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.034224,
+        "rmse": 0.043018,
+        "akurasi_arah_persen": 57.89
+      },
+      "random_forest": {
+        "mae": 0.030486,
+        "rmse": 0.039514,
+        "akurasi_arah_persen": 57.89
+      }
+    },
+    {
+      "kode": "UNVR.JK",
+      "kategori": "Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.132895,
+        "rmse": 0.167711,
+        "akurasi_arah_persen": 39.47
+      },
+      "random_forest": {
+        "mae": 0.125376,
+        "rmse": 0.164162,
+        "akurasi_arah_persen": 39.47
+      }
+    },
+    {
+      "kode": "^GSPC",
+      "kategori": "Saham Global",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.028161,
+        "rmse": 0.035118,
+        "akurasi_arah_persen": 60.53
+      },
+      "random_forest": {
+        "mae": 0.028821,
+        "rmse": 0.035888,
+        "akurasi_arah_persen": 60.53
+      }
+    },
+    {
+      "kode": "^JKSE",
+      "kategori": "Indeks Saham ID",
+      "jumlah_bulan_uji": 38,
+      "linear_regression": {
+        "mae": 0.045066,
+        "rmse": 0.062263,
+        "akurasi_arah_persen": 52.63
+      },
+      "random_forest": {
+        "mae": 0.046765,
+        "rmse": 0.063881,
+        "akurasi_arah_persen": 50.0
+      }
+    }
+  ],
+  "prediksi_bulan_depan_data_terbaru": [
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "ADRO.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.003961,
+      "prediksi_persen": 0.4
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "ASII.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.009252,
+      "prediksi_persen": 0.93
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "BBCA.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.019919,
+      "prediksi_persen": 1.99
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "BBNI.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.006394,
+      "prediksi_persen": 0.64
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "BBRI.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.002025,
+      "prediksi_persen": 0.2
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "BMRI.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.001611,
+      "prediksi_persen": 0.16
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "BTC-USD",
+      "kategori": "Kripto",
+      "prediksi_return_bulan_depan": 0.046538,
+      "prediksi_persen": 4.65
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "EMAS_IDR",
+      "kategori": "Emas",
+      "prediksi_return_bulan_depan": 0.006058,
+      "prediksi_persen": 0.61
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "GC=F",
+      "kategori": "Emas",
+      "prediksi_return_bulan_depan": 0.001865,
+      "prediksi_persen": 0.19
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "GLD",
+      "kategori": "Emas",
+      "prediksi_return_bulan_depan": 0.003712,
+      "prediksi_persen": 0.37
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "ICBP.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.01568,
+      "prediksi_persen": 1.57
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "PTBA.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.011551,
+      "prediksi_persen": 1.16
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "TLKM.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.025504,
+      "prediksi_persen": 2.55
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "TLT",
+      "kategori": "Obligasi",
+      "prediksi_return_bulan_depan": 0.010862,
+      "prediksi_persen": 1.09
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "UNVR.JK",
+      "kategori": "Saham ID",
+      "prediksi_return_bulan_depan": 0.029076,
+      "prediksi_persen": 2.91
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "^GSPC",
+      "kategori": "Saham Global",
+      "prediksi_return_bulan_depan": 0.007728,
+      "prediksi_persen": 0.77
+    },
+    {
+      "tanggal_data": "2026-11-30",
+      "kode": "^JKSE",
+      "kategori": "Indeks Saham ID",
+      "prediksi_return_bulan_depan": 0.030758,
+      "prediksi_persen": 3.08
+    }
+  ]
+}

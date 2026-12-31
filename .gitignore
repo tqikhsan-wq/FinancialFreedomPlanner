@@ -1,0 +1,16 @@
+# Abaikan file build berat & APK agar upload ke GitHub -> Render cepat dan tidak melebihi batas ukuran
+*.apk
+__pycache__/
+*/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Abaikan hasil build sementara Flutter
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/.gradle/
+app/android/app/build/
+app/windows/flutter/ephemeral/

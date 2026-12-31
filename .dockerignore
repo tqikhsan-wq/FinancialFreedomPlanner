@@ -1,0 +1,14 @@
+# Abaikan folder aplikasi mobile Flutter & cache agar ukuran upload server sangat kecil (~2 MB)
+app/
+__pycache__/
+*/__pycache__/
+*.pyc
+*.png
+.git/
+.gitignore
+.idea/
+.vscode/
+*.apk
+CATATAN_LAPORAN_UAS.md
+PANDUAN_SERVER_DAN_APK.md
+jalankan_server_lokal.bat

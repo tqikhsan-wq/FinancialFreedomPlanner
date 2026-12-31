@@ -1,0 +1,450 @@
+{
+  "return_harga_tahunan": [
+    0.13284547,
+    0.07000046,
+    0.05826744,
+    0.07708537,
+    0.05676853,
+    0.03560561,
+    0.04968189,
+    0.10145085,
+    0.00402349,
+    0.00140632,
+    0.11037846,
+    0.11534723,
+    0.01418769,
+    0.49016
+  ],
+  "yield_dividen_tahunan": [
+    0.022,
+    0.0431,
+    0.0436,
+    0.0357,
+    0.0474,
+    0.0462,
+    0.0321,
+    0.0225,
+    0.0909,
+    0.1049,
+    0.0,
+    0.0,
+    0.0298,
+    0.0
+  ],
+  "semua_profil": {
+    "aman": {
+      "profil": "aman",
+      "nama_profil": "Aman (Konservatif)",
+      "deskripsi": "Prioritas utama menjaga nilai uang, risiko rendah, fokus emas & obligasi.",
+      "risk_aversion": 8.0,
+      "metrik_portofolio": {
+        "expected_return_tahunan": 0.101502,
+        "expected_return_persen": 10.15,
+        "return_harga_tahunan": 0.082866,
+        "return_harga_persen": 8.29,
+        "yield_dividen_tahunan": 0.018636,
+        "yield_dividen_persen": 1.86,
+        "volatilitas_tahunan": 0.082527,
+        "volatilitas_persen": 8.25,
+        "volatilitas_bulanan": 0.023824,
+        "sharpe_ratio": 0.5029
+      },
+      "bobot_vektor": [
+        0.15000000000000002,
+        0.0,
+        0.0,
+        0.0,
+        0.03641865254057436,
+        0.0,
+        0.0,
+        0.07300400377081735,
+        0.0237496300189241,
+        0.022484091220883115,
+        0.29434362244880136,
+        0.1499999999999999,
+        0.24999999999999986,
+        0.0
+      ],
+      "alokasi_kategori": {
+        "Obligasi": {
+          "bobot": 0.25,
+          "persen": 25.0,
+          "batas_min_persen": 25.0,
+          "batas_max_persen": 50.0
+        },
+        "Emas": {
+          "bobot": 0.294344,
+          "persen": 29.43,
+          "batas_min_persen": 25.0,
+          "batas_max_persen": 45.0
+        },
+        "Saham ID": {
+          "bobot": 0.305656,
+          "persen": 30.57,
+          "batas_min_persen": 15.0,
+          "batas_max_persen": 35.0
+        },
+        "Saham Global": {
+          "bobot": 0.15,
+          "persen": 15.0,
+          "batas_min_persen": 0.0,
+          "batas_max_persen": 15.0
+        },
+        "Kripto": {
+          "bobot": 0.0,
+          "persen": 0.0,
+          "batas_min_persen": 0.0,
+          "batas_max_persen": 0.0
+        }
+      },
+      "alokasi_aset": [
+        {
+          "kode": "EMAS_IDR",
+          "nama": "Emas (Rp per gram)",
+          "kategori": "Emas",
+          "bobot": 0.294344,
+          "persen": 29.43,
+          "expected_return_tahunan_persen": 11.04,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 18.04
+        },
+        {
+          "kode": "TLT",
+          "nama": "ETF Obligasi AS 20+ th",
+          "kategori": "Obligasi",
+          "bobot": 0.25,
+          "persen": 25.0,
+          "expected_return_tahunan_persen": 4.4,
+          "yield_dividen_persen": 2.98,
+          "volatilitas_tahunan_persen": 13.56
+        },
+        {
+          "kode": "BBCA.JK",
+          "nama": "Bank BCA",
+          "kategori": "Saham ID",
+          "bobot": 0.15,
+          "persen": 15.0,
+          "expected_return_tahunan_persen": 15.48,
+          "yield_dividen_persen": 2.2,
+          "volatilitas_tahunan_persen": 20.74
+        },
+        {
+          "kode": "^GSPC",
+          "nama": "S&P 500 (saham AS)",
+          "kategori": "Saham Global",
+          "bobot": 0.15,
+          "persen": 15.0,
+          "expected_return_tahunan_persen": 11.53,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 14.32
+        },
+        {
+          "kode": "ICBP.JK",
+          "nama": "Indofood CBP",
+          "kategori": "Saham ID",
+          "bobot": 0.073004,
+          "persen": 7.3,
+          "expected_return_tahunan_persen": 12.4,
+          "yield_dividen_persen": 2.25,
+          "volatilitas_tahunan_persen": 25.17
+        },
+        {
+          "kode": "TLKM.JK",
+          "nama": "Telkom Indonesia",
+          "kategori": "Saham ID",
+          "bobot": 0.036419,
+          "persen": 3.64,
+          "expected_return_tahunan_persen": 10.42,
+          "yield_dividen_persen": 4.74,
+          "volatilitas_tahunan_persen": 22.46
+        },
+        {
+          "kode": "PTBA.JK",
+          "nama": "Bukit Asam",
+          "kategori": "Saham ID",
+          "bobot": 0.02375,
+          "persen": 2.37,
+          "expected_return_tahunan_persen": 9.49,
+          "yield_dividen_persen": 9.09,
+          "volatilitas_tahunan_persen": 37.65
+        },
+        {
+          "kode": "ADRO.JK",
+          "nama": "Adaro Energy",
+          "kategori": "Saham ID",
+          "bobot": 0.022484,
+          "persen": 2.25,
+          "expected_return_tahunan_persen": 10.63,
+          "yield_dividen_persen": 10.49,
+          "volatilitas_tahunan_persen": 39.33
+        }
+      ]
+    },
+    "sedang": {
+      "profil": "sedang",
+      "nama_profil": "Sedang (Moderat)",
+      "deskripsi": "Seimbang antara pertumbuhan saham dividen Indonesia, emas, dan obligasi.",
+      "risk_aversion": 3.0,
+      "metrik_portofolio": {
+        "expected_return_tahunan": 0.133913,
+        "expected_return_persen": 13.39,
+        "return_harga_tahunan": 0.121483,
+        "return_harga_persen": 12.15,
+        "yield_dividen_tahunan": 0.01243,
+        "yield_dividen_persen": 1.24,
+        "volatilitas_tahunan": 0.095919,
+        "volatilitas_persen": 9.59,
+        "volatilitas_bulanan": 0.02769,
+        "sharpe_ratio": 0.7706
+      },
+      "bobot_vektor": [
+        0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1497941502460398,
+        0.0,
+        0.020205849753960333,
+        0.2524692383933848,
+        0.2475307616066151,
+        0.0999999999999999,
+        0.04999999999999999
+      ],
+      "alokasi_kategori": {
+        "Saham ID": {
+          "bobot": 0.35,
+          "persen": 35.0,
+          "batas_min_persen": 35.0,
+          "batas_max_persen": 60.0
+        },
+        "Emas": {
+          "bobot": 0.252469,
+          "persen": 25.25,
+          "batas_min_persen": 15.0,
+          "batas_max_persen": 30.0
+        },
+        "Saham Global": {
+          "bobot": 0.247531,
+          "persen": 24.75,
+          "batas_min_persen": 10.0,
+          "batas_max_persen": 25.0
+        },
+        "Obligasi": {
+          "bobot": 0.1,
+          "persen": 10.0,
+          "batas_min_persen": 10.0,
+          "batas_max_persen": 25.0
+        },
+        "Kripto": {
+          "bobot": 0.05,
+          "persen": 5.0,
+          "batas_min_persen": 0.0,
+          "batas_max_persen": 5.0
+        }
+      },
+      "alokasi_aset": [
+        {
+          "kode": "EMAS_IDR",
+          "nama": "Emas (Rp per gram)",
+          "kategori": "Emas",
+          "bobot": 0.252469,
+          "persen": 25.25,
+          "expected_return_tahunan_persen": 11.04,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 18.04
+        },
+        {
+          "kode": "^GSPC",
+          "nama": "S&P 500 (saham AS)",
+          "kategori": "Saham Global",
+          "bobot": 0.247531,
+          "persen": 24.75,
+          "expected_return_tahunan_persen": 11.53,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 14.32
+        },
+        {
+          "kode": "BBCA.JK",
+          "nama": "Bank BCA",
+          "kategori": "Saham ID",
+          "bobot": 0.18,
+          "persen": 18.0,
+          "expected_return_tahunan_persen": 15.48,
+          "yield_dividen_persen": 2.2,
+          "volatilitas_tahunan_persen": 20.74
+        },
+        {
+          "kode": "ICBP.JK",
+          "nama": "Indofood CBP",
+          "kategori": "Saham ID",
+          "bobot": 0.149794,
+          "persen": 14.98,
+          "expected_return_tahunan_persen": 12.4,
+          "yield_dividen_persen": 2.25,
+          "volatilitas_tahunan_persen": 25.17
+        },
+        {
+          "kode": "TLT",
+          "nama": "ETF Obligasi AS 20+ th",
+          "kategori": "Obligasi",
+          "bobot": 0.1,
+          "persen": 10.0,
+          "expected_return_tahunan_persen": 4.4,
+          "yield_dividen_persen": 2.98,
+          "volatilitas_tahunan_persen": 13.56
+        },
+        {
+          "kode": "BTC-USD",
+          "nama": "Bitcoin",
+          "kategori": "Kripto",
+          "bobot": 0.05,
+          "persen": 5.0,
+          "expected_return_tahunan_persen": 49.02,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 71.29
+        },
+        {
+          "kode": "ADRO.JK",
+          "nama": "Adaro Energy",
+          "kategori": "Saham ID",
+          "bobot": 0.020206,
+          "persen": 2.02,
+          "expected_return_tahunan_persen": 10.63,
+          "yield_dividen_persen": 10.49,
+          "volatilitas_tahunan_persen": 39.33
+        }
+      ]
+    },
+    "berani": {
+      "profil": "berani",
+      "nama_profil": "Berani (Agresif)",
+      "deskripsi": "Fokus mengejar pertumbuhan aset maksimal untuk jangka panjang, siap fluktuasi.",
+      "risk_aversion": 1.0,
+      "metrik_portofolio": {
+        "expected_return_tahunan": 0.179992,
+        "expected_return_persen": 18.0,
+        "return_harga_tahunan": 0.165847,
+        "return_harga_persen": 16.58,
+        "yield_dividen_tahunan": 0.014145,
+        "yield_dividen_persen": 1.41,
+        "volatilitas_tahunan": 0.148117,
+        "volatilitas_persen": 14.81,
+        "volatilitas_bulanan": 0.042758,
+        "sharpe_ratio": 0.8101
+      },
+      "bobot_vektor": [
+        0.1999999999999999,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.20000000000000023,
+        0.0,
+        0.05000000000000037,
+        0.1499999999999997,
+        0.24999999999999994,
+        0.0,
+        0.14999999999999997
+      ],
+      "alokasi_kategori": {
+        "Saham ID": {
+          "bobot": 0.45,
+          "persen": 45.0,
+          "batas_min_persen": 45.0,
+          "batas_max_persen": 75.0
+        },
+        "Saham Global": {
+          "bobot": 0.25,
+          "persen": 25.0,
+          "batas_min_persen": 10.0,
+          "batas_max_persen": 25.0
+        },
+        "Emas": {
+          "bobot": 0.15,
+          "persen": 15.0,
+          "batas_min_persen": 5.0,
+          "batas_max_persen": 15.0
+        },
+        "Obligasi": {
+          "bobot": 0.0,
+          "persen": 0.0,
+          "batas_min_persen": 0.0,
+          "batas_max_persen": 10.0
+        },
+        "Kripto": {
+          "bobot": 0.15,
+          "persen": 15.0,
+          "batas_min_persen": 5.0,
+          "batas_max_persen": 15.0
+        }
+      },
+      "alokasi_aset": [
+        {
+          "kode": "^GSPC",
+          "nama": "S&P 500 (saham AS)",
+          "kategori": "Saham Global",
+          "bobot": 0.25,
+          "persen": 25.0,
+          "expected_return_tahunan_persen": 11.53,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 14.32
+        },
+        {
+          "kode": "BBCA.JK",
+          "nama": "Bank BCA",
+          "kategori": "Saham ID",
+          "bobot": 0.2,
+          "persen": 20.0,
+          "expected_return_tahunan_persen": 15.48,
+          "yield_dividen_persen": 2.2,
+          "volatilitas_tahunan_persen": 20.74
+        },
+        {
+          "kode": "ICBP.JK",
+          "nama": "Indofood CBP",
+          "kategori": "Saham ID",
+          "bobot": 0.2,
+          "persen": 20.0,
+          "expected_return_tahunan_persen": 12.4,
+          "yield_dividen_persen": 2.25,
+          "volatilitas_tahunan_persen": 25.17
+        },
+        {
+          "kode": "EMAS_IDR",
+          "nama": "Emas (Rp per gram)",
+          "kategori": "Emas",
+          "bobot": 0.15,
+          "persen": 15.0,
+          "expected_return_tahunan_persen": 11.04,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 18.04
+        },
+        {
+          "kode": "BTC-USD",
+          "nama": "Bitcoin",
+          "kategori": "Kripto",
+          "bobot": 0.15,
+          "persen": 15.0,
+          "expected_return_tahunan_persen": 49.02,
+          "yield_dividen_persen": 0.0,
+          "volatilitas_tahunan_persen": 71.29
+        },
+        {
+          "kode": "ADRO.JK",
+          "nama": "Adaro Energy",
+          "kategori": "Saham ID",
+          "bobot": 0.05,
+          "persen": 5.0,
+          "expected_return_tahunan_persen": 10.63,
+          "yield_dividen_persen": 10.49,
+          "volatilitas_tahunan_persen": 39.33
+        }
+      ]
+    }
+  }
+}

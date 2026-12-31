@@ -1,0 +1,5 @@
+package com.tugasuas.financial_freedom_app
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()

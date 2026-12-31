@@ -1,0 +1,1507 @@
+{
+  "parameter_uji": {
+    "modal_awal": 0,
+    "setoran_bulanan": 2000000,
+    "durasi_tahun": 15,
+    "target_kekayaan": 1000000000,
+    "jumlah_simulasi_monte_carlo": 5000,
+    "periode_kovariansi": {
+      "mulai": "2014-10-31",
+      "akhir": "2026-11-30",
+      "jumlah_bulan": 146
+    }
+  },
+  "hasil_per_profil": {
+    "aman": {
+      "portofolio": {
+        "profil": "aman",
+        "nama_profil": "Aman (Konservatif)",
+        "deskripsi": "Prioritas utama menjaga nilai uang, risiko rendah, fokus emas & obligasi.",
+        "risk_aversion": 8.0,
+        "metrik_portofolio": {
+          "expected_return_tahunan": 0.101502,
+          "expected_return_persen": 10.15,
+          "return_harga_tahunan": 0.082866,
+          "return_harga_persen": 8.29,
+          "yield_dividen_tahunan": 0.018636,
+          "yield_dividen_persen": 1.86,
+          "volatilitas_tahunan": 0.082527,
+          "volatilitas_persen": 8.25,
+          "volatilitas_bulanan": 0.023824,
+          "sharpe_ratio": 0.5029
+        },
+        "bobot_vektor": [
+          0.15000000000000008,
+          0.0,
+          0.0,
+          0.0,
+          0.03641865313386184,
+          0.0,
+          0.0,
+          0.07300400197669757,
+          0.023749631529369084,
+          0.0224840908743055,
+          0.294343622485766,
+          0.15,
+          0.24999999999999986,
+          0.0
+        ],
+        "alokasi_kategori": {
+          "Obligasi": {
+            "bobot": 0.25,
+            "persen": 25.0,
+            "batas_min_persen": 25.0,
+            "batas_max_persen": 50.0
+          },
+          "Emas": {
+            "bobot": 0.294344,
+            "persen": 29.43,
+            "batas_min_persen": 25.0,
+            "batas_max_persen": 45.0
+          },
+          "Saham ID": {
+            "bobot": 0.305656,
+            "persen": 30.57,
+            "batas_min_persen": 15.0,
+            "batas_max_persen": 35.0
+          },
+          "Saham Global": {
+            "bobot": 0.15,
+            "persen": 15.0,
+            "batas_min_persen": 0.0,
+            "batas_max_persen": 15.0
+          },
+          "Kripto": {
+            "bobot": 0.0,
+            "persen": 0.0,
+            "batas_min_persen": 0.0,
+            "batas_max_persen": 0.0
+          }
+        },
+        "alokasi_aset": [
+          {
+            "kode": "EMAS_IDR",
+            "nama": "Emas (Rp per gram)",
+            "kategori": "Emas",
+            "bobot": 0.294344,
+            "persen": 29.43,
+            "expected_return_tahunan_persen": 11.04,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 18.04
+          },
+          {
+            "kode": "TLT",
+            "nama": "ETF Obligasi AS 20+ th",
+            "kategori": "Obligasi",
+            "bobot": 0.25,
+            "persen": 25.0,
+            "expected_return_tahunan_persen": 4.4,
+            "yield_dividen_persen": 2.98,
+            "volatilitas_tahunan_persen": 13.56
+          },
+          {
+            "kode": "BBCA.JK",
+            "nama": "Bank BCA",
+            "kategori": "Saham ID",
+            "bobot": 0.15,
+            "persen": 15.0,
+            "expected_return_tahunan_persen": 15.48,
+            "yield_dividen_persen": 2.2,
+            "volatilitas_tahunan_persen": 20.74
+          },
+          {
+            "kode": "^GSPC",
+            "nama": "S&P 500 (saham AS)",
+            "kategori": "Saham Global",
+            "bobot": 0.15,
+            "persen": 15.0,
+            "expected_return_tahunan_persen": 11.53,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 14.32
+          },
+          {
+            "kode": "ICBP.JK",
+            "nama": "Indofood CBP",
+            "kategori": "Saham ID",
+            "bobot": 0.073004,
+            "persen": 7.3,
+            "expected_return_tahunan_persen": 12.4,
+            "yield_dividen_persen": 2.25,
+            "volatilitas_tahunan_persen": 25.17
+          },
+          {
+            "kode": "TLKM.JK",
+            "nama": "Telkom Indonesia",
+            "kategori": "Saham ID",
+            "bobot": 0.036419,
+            "persen": 3.64,
+            "expected_return_tahunan_persen": 10.42,
+            "yield_dividen_persen": 4.74,
+            "volatilitas_tahunan_persen": 22.46
+          },
+          {
+            "kode": "PTBA.JK",
+            "nama": "Bukit Asam",
+            "kategori": "Saham ID",
+            "bobot": 0.02375,
+            "persen": 2.37,
+            "expected_return_tahunan_persen": 9.49,
+            "yield_dividen_persen": 9.09,
+            "volatilitas_tahunan_persen": 37.65
+          },
+          {
+            "kode": "ADRO.JK",
+            "nama": "Adaro Energy",
+            "kategori": "Saham ID",
+            "bobot": 0.022484,
+            "persen": 2.25,
+            "expected_return_tahunan_persen": 10.63,
+            "yield_dividen_persen": 10.49,
+            "volatilitas_tahunan_persen": 39.33
+          }
+        ]
+      },
+      "simulasi_compounding": {
+        "dengan_compounding": {
+          "reinvestasi_dividen": true,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 87605475,
+          "total_keuntungan": 461903139,
+          "nilai_akhir": 821903139,
+          "estimasi_dividen_tahunan_akhir": 15317198,
+          "target_tercapai": false,
+          "bulan_tercapai": null,
+          "tahun_tercapai": null,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 25313194,
+              "akumulasi_dividen": 249834
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 53226899,
+              "akumulasi_dividen": 992818
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 84008274,
+              "akumulasi_dividen": 2279616
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 117951925,
+              "akumulasi_dividen": 4166094
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 155382723,
+              "akumulasi_dividen": 6713860
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 196658915,
+              "akumulasi_dividen": 9990851
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 242175551,
+              "akumulasi_dividen": 14071982
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 292368266,
+              "akumulasi_dividen": 19039865
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 347717449,
+              "akumulasi_dividen": 24985599
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 408752844,
+              "akumulasi_dividen": 32009643
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 476058613,
+              "akumulasi_dividen": 40222775
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 550278933,
+              "akumulasi_dividen": 49747153
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 632124160,
+              "akumulasi_dividen": 60717487
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 722377626,
+              "akumulasi_dividen": 73282325
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 821903139,
+              "akumulasi_dividen": 87605475
+            }
+          ]
+        },
+        "tanpa_compounding": {
+          "reinvestasi_dividen": false,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 77331363,
+          "total_keuntungan": 413135207,
+          "nilai_akhir": 773135207,
+          "estimasi_dividen_tahunan_akhir": 12967179,
+          "target_tercapai": false,
+          "bulan_tercapai": null,
+          "tahun_tercapai": null,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 25306400,
+              "akumulasi_dividen": 246331
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 53167431,
+              "akumulasi_dividen": 970667
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 83794787,
+              "akumulasi_dividen": 2212619
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 117417700,
+              "akumulasi_dividen": 4015080
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 154284401,
+              "akumulasi_dividen": 6424497
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 194663690,
+              "akumulasi_dividen": 9491165
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 238846640,
+              "akumulasi_dividen": 13269548
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 287148445,
+              "akumulasi_dividen": 17818624
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 339910418,
+              "akumulasi_dividen": 23202256
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 397502156,
+              "akumulasi_dividen": 29489602
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 460323880,
+              "akumulasi_dividen": 36755547
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 528808980,
+              "akumulasi_dividen": 45081185
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 603426755,
+              "akumulasi_dividen": 54554327
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 684685397,
+              "akumulasi_dividen": 65270064
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 773135207,
+              "akumulasi_dividen": 77331363
+            }
+          ]
+        },
+        "selisih_compounding_rp": 48767932,
+        "persen_tambahan_compounding": 6.31
+      },
+      "monte_carlo": {
+        "jumlah_simulasi": 5000,
+        "target_kekayaan": 1000000000,
+        "reinvestasi_dividen": true,
+        "peluang_tercapai_persen": 15.06,
+        "jumlah_skenario_berhasil": 753,
+        "skenario_pesimis_p10": 606539240,
+        "skenario_bawah_p25": 697930228,
+        "skenario_normal_p50": 801914862,
+        "skenario_atas_p75": 926500743,
+        "skenario_optimis_p90": 1065163966,
+        "rata_rata_akhir": 823937391,
+        "jalur_persentil_tahunan": [
+          {
+            "tahun": 0,
+            "total_setoran": 0,
+            "p10": 0,
+            "p50": 0,
+            "p90": 0
+          },
+          {
+            "tahun": 1,
+            "total_setoran": 24000000,
+            "p10": 23708162,
+            "p50": 25276235,
+            "p90": 26968966
+          },
+          {
+            "tahun": 2,
+            "total_setoran": 48000000,
+            "p10": 48484744,
+            "p50": 53075066,
+            "p90": 58097477
+          },
+          {
+            "tahun": 3,
+            "total_setoran": 72000000,
+            "p10": 74901749,
+            "p50": 83666633,
+            "p90": 93756780
+          },
+          {
+            "tahun": 4,
+            "total_setoran": 96000000,
+            "p10": 103207325,
+            "p50": 117485180,
+            "p90": 132956700
+          },
+          {
+            "tahun": 5,
+            "total_setoran": 120000000,
+            "p10": 133690111,
+            "p50": 154251230,
+            "p90": 178196057
+          },
+          {
+            "tahun": 6,
+            "total_setoran": 144000000,
+            "p10": 166799951,
+            "p50": 194722199,
+            "p90": 229314184
+          },
+          {
+            "tahun": 7,
+            "total_setoran": 168000000,
+            "p10": 202060920,
+            "p50": 239285823,
+            "p90": 284351388
+          },
+          {
+            "tahun": 8,
+            "total_setoran": 192000000,
+            "p10": 240422779,
+            "p50": 287541835,
+            "p90": 348887866
+          },
+          {
+            "tahun": 9,
+            "total_setoran": 216000000,
+            "p10": 283143079,
+            "p50": 343571433,
+            "p90": 420781577
+          },
+          {
+            "tahun": 10,
+            "total_setoran": 240000000,
+            "p10": 326480143,
+            "p50": 402015523,
+            "p90": 499827576
+          },
+          {
+            "tahun": 11,
+            "total_setoran": 264000000,
+            "p10": 373757658,
+            "p50": 465827278,
+            "p90": 591340804
+          },
+          {
+            "tahun": 12,
+            "total_setoran": 288000000,
+            "p10": 426393915,
+            "p50": 539068519,
+            "p90": 687645857
+          },
+          {
+            "tahun": 13,
+            "total_setoran": 312000000,
+            "p10": 479602680,
+            "p50": 618424709,
+            "p90": 798505105
+          },
+          {
+            "tahun": 14,
+            "total_setoran": 336000000,
+            "p10": 542163649,
+            "p50": 704957867,
+            "p90": 919106754
+          },
+          {
+            "tahun": 15,
+            "total_setoran": 360000000,
+            "p10": 606539240,
+            "p50": 801914862,
+            "p90": 1065163966
+          }
+        ]
+      }
+    },
+    "sedang": {
+      "portofolio": {
+        "profil": "sedang",
+        "nama_profil": "Sedang (Moderat)",
+        "deskripsi": "Seimbang antara pertumbuhan saham dividen Indonesia, emas, dan obligasi.",
+        "risk_aversion": 3.0,
+        "metrik_portofolio": {
+          "expected_return_tahunan": 0.133913,
+          "expected_return_persen": 13.39,
+          "return_harga_tahunan": 0.121483,
+          "return_harga_persen": 12.15,
+          "yield_dividen_tahunan": 0.01243,
+          "yield_dividen_persen": 1.24,
+          "volatilitas_tahunan": 0.095919,
+          "volatilitas_persen": 9.59,
+          "volatilitas_bulanan": 0.02769,
+          "sharpe_ratio": 0.7706
+        },
+        "bobot_vektor": [
+          0.18000000000000005,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.14979415291233392,
+          0.0,
+          0.020205847087666047,
+          0.25246922287352397,
+          0.24753077712647603,
+          0.09999999999999995,
+          0.04999999999999999
+        ],
+        "alokasi_kategori": {
+          "Saham ID": {
+            "bobot": 0.35,
+            "persen": 35.0,
+            "batas_min_persen": 35.0,
+            "batas_max_persen": 60.0
+          },
+          "Emas": {
+            "bobot": 0.252469,
+            "persen": 25.25,
+            "batas_min_persen": 15.0,
+            "batas_max_persen": 30.0
+          },
+          "Saham Global": {
+            "bobot": 0.247531,
+            "persen": 24.75,
+            "batas_min_persen": 10.0,
+            "batas_max_persen": 25.0
+          },
+          "Obligasi": {
+            "bobot": 0.1,
+            "persen": 10.0,
+            "batas_min_persen": 10.0,
+            "batas_max_persen": 25.0
+          },
+          "Kripto": {
+            "bobot": 0.05,
+            "persen": 5.0,
+            "batas_min_persen": 0.0,
+            "batas_max_persen": 5.0
+          }
+        },
+        "alokasi_aset": [
+          {
+            "kode": "EMAS_IDR",
+            "nama": "Emas (Rp per gram)",
+            "kategori": "Emas",
+            "bobot": 0.252469,
+            "persen": 25.25,
+            "expected_return_tahunan_persen": 11.04,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 18.04
+          },
+          {
+            "kode": "^GSPC",
+            "nama": "S&P 500 (saham AS)",
+            "kategori": "Saham Global",
+            "bobot": 0.247531,
+            "persen": 24.75,
+            "expected_return_tahunan_persen": 11.53,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 14.32
+          },
+          {
+            "kode": "BBCA.JK",
+            "nama": "Bank BCA",
+            "kategori": "Saham ID",
+            "bobot": 0.18,
+            "persen": 18.0,
+            "expected_return_tahunan_persen": 15.48,
+            "yield_dividen_persen": 2.2,
+            "volatilitas_tahunan_persen": 20.74
+          },
+          {
+            "kode": "ICBP.JK",
+            "nama": "Indofood CBP",
+            "kategori": "Saham ID",
+            "bobot": 0.149794,
+            "persen": 14.98,
+            "expected_return_tahunan_persen": 12.4,
+            "yield_dividen_persen": 2.25,
+            "volatilitas_tahunan_persen": 25.17
+          },
+          {
+            "kode": "TLT",
+            "nama": "ETF Obligasi AS 20+ th",
+            "kategori": "Obligasi",
+            "bobot": 0.1,
+            "persen": 10.0,
+            "expected_return_tahunan_persen": 4.4,
+            "yield_dividen_persen": 2.98,
+            "volatilitas_tahunan_persen": 13.56
+          },
+          {
+            "kode": "BTC-USD",
+            "nama": "Bitcoin",
+            "kategori": "Kripto",
+            "bobot": 0.05,
+            "persen": 5.0,
+            "expected_return_tahunan_persen": 49.02,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 71.29
+          },
+          {
+            "kode": "ADRO.JK",
+            "nama": "Adaro Energy",
+            "kategori": "Saham ID",
+            "bobot": 0.020206,
+            "persen": 2.02,
+            "expected_return_tahunan_persen": 10.63,
+            "yield_dividen_persen": 10.49,
+            "volatilitas_tahunan_persen": 39.33
+          }
+        ]
+      },
+      "simulasi_compounding": {
+        "dengan_compounding": {
+          "reinvestasi_dividen": true,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 70363189,
+          "total_keuntungan": 722733638,
+          "nilai_akhir": 1082733638,
+          "estimasi_dividen_tahunan_akhir": 13458338,
+          "target_tercapai": true,
+          "bulan_tercapai": 174,
+          "tahun_tercapai": 14.5,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 25710766,
+              "akumulasi_dividen": 168048
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 54893956,
+              "akumulasi_dividen": 674049
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 88018547,
+              "akumulasi_dividen": 1563646
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 125616854,
+              "akumulasi_dividen": 2888648
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 168293084,
+              "akumulasi_dividen": 4707857
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 216733047,
+              "akumulasi_dividen": 7088022
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 271715178,
+              "akumulasi_dividen": 10104902
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 334123042,
+              "akumulasi_dividen": 13844491
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 404959540,
+              "akumulasi_dividen": 18404396
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 485363019,
+              "akumulasi_dividen": 23895406
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 576625569,
+              "akumulasi_dividen": 30443274
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 680213786,
+              "akumulasi_dividen": 38190736
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 797792341,
+              "akumulasi_dividen": 47299807
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 931250729,
+              "akumulasi_dividen": 57954381
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 1082733638,
+              "akumulasi_dividen": 70363189
+            }
+          ]
+        },
+        "tanpa_compounding": {
+          "reinvestasi_dividen": false,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 64206399,
+          "total_keuntungan": 667742333,
+          "nilai_akhir": 1027742333,
+          "estimasi_dividen_tahunan_akhir": 11976715,
+          "target_tercapai": true,
+          "bulan_tercapai": 178,
+          "tahun_tercapai": 14.83,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 25705149,
+              "akumulasi_dividen": 166092
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 54842739,
+              "akumulasi_dividen": 662057
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 87829756,
+              "akumulasi_dividen": 1527970
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 125133839,
+              "akumulasi_dividen": 2808773
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 167279440,
+              "akumulasi_dividen": 4554868
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 214854722,
+              "akumulasi_dividen": 6822780
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 268519301,
+              "akumulasi_dividen": 9675902
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 329012925,
+              "akumulasi_dividen": 13185327
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 397165208,
+              "akumulasi_dividen": 17430783
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 473906549,
+              "akumulasi_dividen": 22501688
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 560280375,
+              "akumulasi_dividen": 28498319
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 657456872,
+              "akumulasi_dividen": 35533136
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 766748384,
+              "akumulasi_dividen": 43732262
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 889626681,
+              "akumulasi_dividen": 53237141
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 1027742333,
+              "akumulasi_dividen": 64206399
+            }
+          ]
+        },
+        "selisih_compounding_rp": 54991305,
+        "persen_tambahan_compounding": 5.35
+      },
+      "monte_carlo": {
+        "jumlah_simulasi": 5000,
+        "target_kekayaan": 1000000000,
+        "reinvestasi_dividen": true,
+        "peluang_tercapai_persen": 56.8,
+        "jumlah_skenario_berhasil": 2840,
+        "skenario_pesimis_p10": 747293660,
+        "skenario_bawah_p25": 882020961,
+        "skenario_normal_p50": 1044075853,
+        "skenario_atas_p75": 1243751271,
+        "skenario_optimis_p90": 1469768793,
+        "rata_rata_akhir": 1084937144,
+        "jalur_persentil_tahunan": [
+          {
+            "tahun": 0,
+            "total_setoran": 0,
+            "p10": 0,
+            "p50": 0,
+            "p90": 0
+          },
+          {
+            "tahun": 1,
+            "total_setoran": 24000000,
+            "p10": 23820247,
+            "p50": 25667282,
+            "p90": 27685163
+          },
+          {
+            "tahun": 2,
+            "total_setoran": 48000000,
+            "p10": 49194322,
+            "p50": 54683814,
+            "p90": 60797052
+          },
+          {
+            "tahun": 3,
+            "total_setoran": 72000000,
+            "p10": 76886121,
+            "p50": 87506457,
+            "p90": 100087468
+          },
+          {
+            "tahun": 4,
+            "total_setoran": 96000000,
+            "p10": 107240741,
+            "p50": 124871317,
+            "p90": 144500510
+          },
+          {
+            "tahun": 5,
+            "total_setoran": 120000000,
+            "p10": 140703441,
+            "p50": 166627940,
+            "p90": 197501986
+          },
+          {
+            "tahun": 6,
+            "total_setoran": 144000000,
+            "p10": 178097138,
+            "p50": 213821921,
+            "p90": 259550782
+          },
+          {
+            "tahun": 7,
+            "total_setoran": 168000000,
+            "p10": 218893584,
+            "p50": 267209625,
+            "p90": 328241485
+          },
+          {
+            "tahun": 8,
+            "total_setoran": 192000000,
+            "p10": 264177937,
+            "p50": 326554155,
+            "p90": 411085904
+          },
+          {
+            "tahun": 9,
+            "total_setoran": 216000000,
+            "p10": 315677948,
+            "p50": 397849001,
+            "p90": 506931857
+          },
+          {
+            "tahun": 10,
+            "total_setoran": 240000000,
+            "p10": 370382225,
+            "p50": 473796821,
+            "p90": 615312139
+          },
+          {
+            "tahun": 11,
+            "total_setoran": 264000000,
+            "p10": 430273593,
+            "p50": 559517676,
+            "p90": 744461374
+          },
+          {
+            "tahun": 12,
+            "total_setoran": 288000000,
+            "p10": 498615541,
+            "p50": 659849681,
+            "p90": 884434827
+          },
+          {
+            "tahun": 13,
+            "total_setoran": 312000000,
+            "p10": 570034813,
+            "p50": 772675613,
+            "p90": 1052944619
+          },
+          {
+            "tahun": 14,
+            "total_setoran": 336000000,
+            "p10": 654200058,
+            "p50": 898941481,
+            "p90": 1239789545
+          },
+          {
+            "tahun": 15,
+            "total_setoran": 360000000,
+            "p10": 747293660,
+            "p50": 1044075853,
+            "p90": 1469768793
+          }
+        ]
+      }
+    },
+    "berani": {
+      "portofolio": {
+        "profil": "berani",
+        "nama_profil": "Berani (Agresif)",
+        "deskripsi": "Fokus mengejar pertumbuhan aset maksimal untuk jangka panjang, siap fluktuasi.",
+        "risk_aversion": 1.0,
+        "metrik_portofolio": {
+          "expected_return_tahunan": 0.179992,
+          "expected_return_persen": 18.0,
+          "return_harga_tahunan": 0.165847,
+          "return_harga_persen": 16.58,
+          "yield_dividen_tahunan": 0.014145,
+          "yield_dividen_persen": 1.41,
+          "volatilitas_tahunan": 0.148117,
+          "volatilitas_persen": 14.81,
+          "volatilitas_bulanan": 0.042758,
+          "sharpe_ratio": 0.8101
+        },
+        "bobot_vektor": [
+          0.19999999999999965,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2000000000000003,
+          0.0,
+          0.050000000000000495,
+          0.14999999999999986,
+          0.2499999999999999,
+          0.0,
+          0.14999999999999994
+        ],
+        "alokasi_kategori": {
+          "Saham ID": {
+            "bobot": 0.45,
+            "persen": 45.0,
+            "batas_min_persen": 45.0,
+            "batas_max_persen": 75.0
+          },
+          "Saham Global": {
+            "bobot": 0.25,
+            "persen": 25.0,
+            "batas_min_persen": 10.0,
+            "batas_max_persen": 25.0
+          },
+          "Emas": {
+            "bobot": 0.15,
+            "persen": 15.0,
+            "batas_min_persen": 5.0,
+            "batas_max_persen": 15.0
+          },
+          "Obligasi": {
+            "bobot": 0.0,
+            "persen": 0.0,
+            "batas_min_persen": 0.0,
+            "batas_max_persen": 10.0
+          },
+          "Kripto": {
+            "bobot": 0.15,
+            "persen": 15.0,
+            "batas_min_persen": 5.0,
+            "batas_max_persen": 15.0
+          }
+        },
+        "alokasi_aset": [
+          {
+            "kode": "^GSPC",
+            "nama": "S&P 500 (saham AS)",
+            "kategori": "Saham Global",
+            "bobot": 0.25,
+            "persen": 25.0,
+            "expected_return_tahunan_persen": 11.53,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 14.32
+          },
+          {
+            "kode": "BBCA.JK",
+            "nama": "Bank BCA",
+            "kategori": "Saham ID",
+            "bobot": 0.2,
+            "persen": 20.0,
+            "expected_return_tahunan_persen": 15.48,
+            "yield_dividen_persen": 2.2,
+            "volatilitas_tahunan_persen": 20.74
+          },
+          {
+            "kode": "ICBP.JK",
+            "nama": "Indofood CBP",
+            "kategori": "Saham ID",
+            "bobot": 0.2,
+            "persen": 20.0,
+            "expected_return_tahunan_persen": 12.4,
+            "yield_dividen_persen": 2.25,
+            "volatilitas_tahunan_persen": 25.17
+          },
+          {
+            "kode": "EMAS_IDR",
+            "nama": "Emas (Rp per gram)",
+            "kategori": "Emas",
+            "bobot": 0.15,
+            "persen": 15.0,
+            "expected_return_tahunan_persen": 11.04,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 18.04
+          },
+          {
+            "kode": "BTC-USD",
+            "nama": "Bitcoin",
+            "kategori": "Kripto",
+            "bobot": 0.15,
+            "persen": 15.0,
+            "expected_return_tahunan_persen": 49.02,
+            "yield_dividen_persen": 0.0,
+            "volatilitas_tahunan_persen": 71.29
+          },
+          {
+            "kode": "ADRO.JK",
+            "nama": "Adaro Energy",
+            "kategori": "Saham ID",
+            "bobot": 0.05,
+            "persen": 5.0,
+            "expected_return_tahunan_persen": 10.63,
+            "yield_dividen_persen": 10.49,
+            "volatilitas_tahunan_persen": 39.33
+          }
+        ]
+      },
+      "simulasi_compounding": {
+        "dengan_compounding": {
+          "reinvestasi_dividen": true,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 104719097,
+          "total_keuntungan": 1260601695,
+          "nilai_akhir": 1620601695,
+          "estimasi_dividen_tahunan_akhir": 22923411,
+          "target_tercapai": true,
+          "bulan_tercapai": 149,
+          "tahun_tercapai": 12.42,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 26274086,
+              "akumulasi_dividen": 192129
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 57314360,
+              "akumulasi_dividen": 780002
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 93985421,
+              "akumulasi_dividen": 1835406
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 137308708,
+              "akumulasi_dividen": 3443154
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 188490954,
+              "akumulasi_dividen": 5703441
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 248957793,
+              "akumulasi_dividen": 8734641
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 320393476,
+              "akumulasi_dividen": 12676599
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 404787778,
+              "akumulasi_dividen": 17694529
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 504491429,
+              "akumulasi_dividen": 23983614
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 622281583,
+              "akumulasi_dividen": 31774446
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 761439180,
+              "akumulasi_dividen": 41339446
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 925840331,
+              "akumulasi_dividen": 53000452
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 1120064282,
+              "akumulasi_dividen": 67137686
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 1349520966,
+              "akumulasi_dividen": 84200341
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 1620601695,
+              "akumulasi_dividen": 104719097
+            }
+          ]
+        },
+        "tanpa_compounding": {
+          "reinvestasi_dividen": false,
+          "durasi_tahun": 15,
+          "durasi_bulan": 180,
+          "modal_awal": 0,
+          "setoran_bulanan": 2000000,
+          "total_setoran": 360000000,
+          "total_dividen": 93497319,
+          "total_keuntungan": 1147294648,
+          "nilai_akhir": 1507294648,
+          "estimasi_dividen_tahunan_akhir": 19998163,
+          "target_tercapai": true,
+          "bulan_tercapai": 153,
+          "tahun_tercapai": 12.75,
+          "ringkasan_tahunan": [
+            {
+              "tahun": 0,
+              "total_setoran": 0,
+              "total_kekayaan": 0,
+              "akumulasi_dividen": 0
+            },
+            {
+              "tahun": 1,
+              "total_setoran": 24000000,
+              "total_kekayaan": 26266803,
+              "akumulasi_dividen": 189050
+            },
+            {
+              "tahun": 2,
+              "total_setoran": 48000000,
+              "total_kekayaan": 57241955,
+              "akumulasi_dividen": 761527
+            },
+            {
+              "tahun": 3,
+              "total_setoran": 72000000,
+              "total_kekayaan": 93706320,
+              "akumulasi_dividen": 1781021
+            },
+            {
+              "tahun": 4,
+              "total_setoran": 96000000,
+              "total_kekayaan": 136570271,
+              "akumulasi_dividen": 3321669
+            },
+            {
+              "tahun": 5,
+              "total_setoran": 120000000,
+              "total_kekayaan": 186895159,
+              "akumulasi_dividen": 5469902
+            },
+            {
+              "tahun": 6,
+              "total_setoran": 144000000,
+              "total_kekayaan": 245918360,
+              "akumulasi_dividen": 8326487
+            },
+            {
+              "tahun": 7,
+              "total_setoran": 168000000,
+              "total_kekayaan": 315082465,
+              "akumulasi_dividen": 12008901
+            },
+            {
+              "tahun": 8,
+              "total_setoran": 192000000,
+              "total_kekayaan": 396069313,
+              "akumulasi_dividen": 16654107
+            },
+            {
+              "tahun": 9,
+              "total_setoran": 216000000,
+              "total_kekayaan": 490839674,
+              "akumulasi_dividen": 22421780
+            },
+            {
+              "tahun": 10,
+              "total_setoran": 240000000,
+              "total_kekayaan": 601679503,
+              "akumulasi_dividen": 29498079
+            },
+            {
+              "tahun": 11,
+              "total_setoran": 264000000,
+              "total_kekayaan": 731253876,
+              "akumulasi_dividen": 38100035
+            },
+            {
+              "tahun": 12,
+              "total_setoran": 288000000,
+              "total_kekayaan": 882669864,
+              "akumulasi_dividen": 48480675
+            },
+            {
+              "tahun": 13,
+              "total_setoran": 312000000,
+              "total_kekayaan": 1059549836,
+              "akumulasi_dividen": 60934987
+            },
+            {
+              "tahun": 14,
+              "total_setoran": 336000000,
+              "total_kekayaan": 1266116923,
+              "akumulasi_dividen": 75806885
+            },
+            {
+              "tahun": 15,
+              "total_setoran": 360000000,
+              "total_kekayaan": 1507294648,
+              "akumulasi_dividen": 93497319
+            }
+          ]
+        },
+        "selisih_compounding_rp": 113307047,
+        "persen_tambahan_compounding": 7.52
+      },
+      "monte_carlo": {
+        "jumlah_simulasi": 5000,
+        "target_kekayaan": 1000000000,
+        "reinvestasi_dividen": true,
+        "peluang_tercapai_persen": 82.7,
+        "jumlah_skenario_berhasil": 4135,
+        "skenario_pesimis_p10": 864603794,
+        "skenario_bawah_p25": 1127360312,
+        "skenario_normal_p50": 1479650361,
+        "skenario_atas_p75": 1956296885,
+        "skenario_optimis_p90": 2563585495,
+        "rata_rata_akhir": 1630833610,
+        "jalur_persentil_tahunan": [
+          {
+            "tahun": 0,
+            "total_setoran": 0,
+            "p10": 0,
+            "p50": 0,
+            "p90": 0
+          },
+          {
+            "tahun": 1,
+            "total_setoran": 24000000,
+            "p10": 23314032,
+            "p50": 26166893,
+            "p90": 29440669
+          },
+          {
+            "tahun": 2,
+            "total_setoran": 48000000,
+            "p10": 48220621,
+            "p50": 56820339,
+            "p90": 66983217
+          },
+          {
+            "tahun": 3,
+            "total_setoran": 72000000,
+            "p10": 75818992,
+            "p50": 92721683,
+            "p90": 114428837
+          },
+          {
+            "tahun": 4,
+            "total_setoran": 96000000,
+            "p10": 106669289,
+            "p50": 135243852,
+            "p90": 170009754
+          },
+          {
+            "tahun": 5,
+            "total_setoran": 120000000,
+            "p10": 141339666,
+            "p50": 184028225,
+            "p90": 240796831
+          },
+          {
+            "tahun": 6,
+            "total_setoran": 144000000,
+            "p10": 181011562,
+            "p50": 240867541,
+            "p90": 327971712
+          },
+          {
+            "tahun": 7,
+            "total_setoran": 168000000,
+            "p10": 224964639,
+            "p50": 307806008,
+            "p90": 428168968
+          },
+          {
+            "tahun": 8,
+            "total_setoran": 192000000,
+            "p10": 275265861,
+            "p50": 384487148,
+            "p90": 556598712
+          },
+          {
+            "tahun": 9,
+            "total_setoran": 216000000,
+            "p10": 334047058,
+            "p50": 482137910,
+            "p90": 711679621
+          },
+          {
+            "tahun": 10,
+            "total_setoran": 240000000,
+            "p10": 397625216,
+            "p50": 587162145,
+            "p90": 894974233
+          },
+          {
+            "tahun": 11,
+            "total_setoran": 264000000,
+            "p10": 468228395,
+            "p50": 709938090,
+            "p90": 1123489499
+          },
+          {
+            "tahun": 12,
+            "total_setoran": 288000000,
+            "p10": 552043708,
+            "p50": 858248590,
+            "p90": 1378900079
+          },
+          {
+            "tahun": 13,
+            "total_setoran": 312000000,
+            "p10": 637930264,
+            "p50": 1034819423,
+            "p90": 1700341252
+          },
+          {
+            "tahun": 14,
+            "total_setoran": 336000000,
+            "p10": 743599183,
+            "p50": 1237397396,
+            "p90": 2071141040
+          },
+          {
+            "tahun": 15,
+            "total_setoran": 360000000,
+            "p10": 864603794,
+            "p50": 1479650361,
+            "p90": 2563585495
+          }
+        ]
+      }
+    }
+  }
+}
