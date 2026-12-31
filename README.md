@@ -11,6 +11,14 @@ Proyek ini membantu menghitung:
 
 ---
 
+## Tampilan Aplikasi
+
+| 1. Umur | 2. Uang | 3. Impian | 4. Karakter | 5. Hasil Simulasi |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="screenshots/01_langkah_umur.jpg" width="180" alt="Langkah 1 Umur" /> | <img src="screenshots/02_langkah_uang.jpg" width="180" alt="Langkah 2 Uang" /> | <img src="screenshots/03_langkah_impian.jpg" width="180" alt="Langkah 3 Impian" /> | <img src="screenshots/04_langkah_karakter.jpg" width="180" alt="Langkah 4 Karakter" /> | <img src="screenshots/05_hasil_simulasi.jpg" width="180" alt="Hasil Simulasi" /> |
+
+---
+
 ## Fitur Utama
 
 - **Optimasi Portofolio Markowitz** — Menghitung bobot aset optimal untuk profil risiko `aman`, `sedang`, dan `berani`.
@@ -61,6 +69,7 @@ FinancialFreedomPlanner/
 │   ├── model_*.joblib       # Model ML terlatih
 │   └── grafik_*.png         # Grafik perbandingan & prediksi model
 ├── dataset.py               # Skrip pengumpulan/pembentukan dataset
+├── screenshots/             # Tangkapan layar tampilan aplikasi mobile
 ├── jalankan_server_lokal.bat # Shortcut menjalankan server di Windows (Hotspot/LAN)
 ├── requirements.txt         # Daftar dependensi Python
 ├── render.yaml              # Konfigurasi deploy gratis ke Render.com
